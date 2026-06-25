@@ -1,0 +1,16 @@
+{
+  "name": "porky-cxml-server",
+  "version": "1.0.0",
+  "description": "cXML PunchOutSetup server for Porky Products (Birchstreet integration)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["cxml", "punchout", "birchstreet"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "fast-xml-parser": "^5.9.3"
+  }
+}

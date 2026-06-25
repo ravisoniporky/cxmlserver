@@ -1,0 +1,56 @@
+<?xml version="1.0"?>
+<!DOCTYPE cXML SYSTEM "http://xml.cXML.org/schemas/cXML/1.1.009/cXML.dtd">
+<cXML payloadID="200806240247.1214344040343.1516104231124080838@birchstreet.com" xml:lang="en-US" timestamp="2008-06-24T02:47:26">
+<Header>
+<From>
+<Credential domain="NetworkId">
+<Identity>Hyatt_Properties</Identity>
+</Credential>
+</From>
+<To>
+<Credential domain="NetworkId">
+<Identity>Porky_GT</Identity>
+</Credential>
+</To>
+<Sender>
+<Credential domain="birchstreet.com">
+<Identity>Hyatt_Properties</Identity>
+<SharedSecret>123hyatt321</SharedSecret>
+</Credential>
+<UserAgent>V7</UserAgent>
+</Sender>
+</Header>
+<Request deploymentMode="production">
+<PunchOutSetupRequest operation="create">
+<BuyerCookie>6-24-2008-14-47-26-484-SATRSSA4</BuyerCookie>
+<Extrinsic name="UniqueName">SATRSSA4$$9740</Extrinsic>
+<Extrinsic name="UserEmail">ragarcia@hyatt.com</Extrinsic>
+<BrowserFormPost>
+<URL>https://www01.birchstreetsystems.com:443/j4/ReceiveItemsXXX</URL>
+</BrowserFormPost>
+<SupplierSetup>
+<URL>https://www.XXXXX.com/ui/setuprequest.hcf?id=3a5592571f97-4562-8359-af759b253b81</URL>
+</SupplierSetup>
+<ShipTo>
+<Address>
+<Name xml:lang="en">Hyatt Regency San Antonio</Name>
+<PostalAddress>
+<DeliverTo>Receiving Dock</DeliverTo>
+<Street>123 Losoya</Street>
+<City>San Antonio</City>
+<State>TX</State>
+<PostalCode>78205</PostalCode>
+<Country isoCountryCode="US">US</Country>
+</PostalAddress>
+<Phone name="work">
+<TelephoneNumber>
+<CountryCode isoCountryCode="US">1</CountryCode>
+<AreaOrCityCode>210</AreaOrCityCode>
+<Number>2221234</Number>
+</TelephoneNumber>
+</Phone>
+</Address>
+</ShipTo>
+</PunchOutSetupRequest>
+</Request>
+</cXML>
